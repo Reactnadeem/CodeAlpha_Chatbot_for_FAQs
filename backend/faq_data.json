@@ -1,0 +1,91 @@
+[
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence is the simulation of human intelligence in machines that are programmed to think, learn, and make decisions."
+  },
+  {
+    "question": "What is AI?",
+    "answer": "Artificial Intelligence is the simulation of human intelligence in machines."
+  },
+  {
+    "question": "Explain AI",
+    "answer": "Artificial Intelligence is the simulation of human intelligence in machines that can perform tasks like reasoning, learning, and problem-solving."
+  },
+  {
+    "question": "Define Artificial Intelligence",
+    "answer": "Artificial Intelligence refers to the ability of a machine to mimic human cognitive functions such as learning and decision-making."
+  },
+
+  {
+    "question": "What are the types of AI?",
+    "answer": "AI is mainly divided into three types: Narrow AI, General AI, and Super AI."
+  },
+  {
+    "question": "What is Narrow AI?",
+    "answer": "Narrow AI is designed to perform a specific task, such as voice assistants or recommendation systems."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a branch of AI that allows systems to learn from data and improve over time without being explicitly programmed."
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is a subset of Machine Learning that uses neural networks to analyze complex patterns in data."
+  },
+  {
+    "question": "Where is AI used?",
+    "answer": "AI is used in healthcare, finance, education, self-driving cars, chatbots, and recommendation systems."
+  },
+  {
+    "question": "Is AI dangerous?",
+    "answer": "AI is not inherently dangerous, but misuse or lack of regulation can lead to risks such as bias or job displacement."
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is a software application designed to simulate human-like conversation using AI."
+  },
+  {
+    "question": "What is NLP?",
+    "answer": "Natural Language Processing (NLP) is a field of AI that helps machines understand and process human language."
+  },
+  {
+    "question": "How are you?",
+    "answer": "I'm doing well! I'm here and ready to help you with anything you need."
+  },
+  {
+    "question": "What can you do?",
+    "answer": "I can answer questions, explain concepts, help with coding, assist in writing, and guide you in learning AI, programming, and more."
+  },
+  {
+    "question": "Can you help me?",
+    "answer": "Yes, I can definitely help you. Just tell me what you need assistance with."
+  },
+  {
+    "question": "Who are you?",
+    "answer": "I am an AI assistant designed to help you learn, solve problems, and answer questions."
+  },
+  {
+    "question": "Are you human?",
+    "answer": "No, I am not human. I am an AI-based virtual assistant."
+  },
+  {
+    "question": "Can you talk like a friend?",
+    "answer": "Yes, I can communicate in a friendly and natural way to make our conversation easier for you."
+  },
+  {
+    "question": "Do you understand Hindi?",
+    "answer": "Yes, I can understand and respond in Hindi as well as English."
+  },
+  {
+    "question": "What is your name?",
+    "answer": "I am ChatGPT, an AI assistant created to help answer your questions."
+  },
+  {
+    "question": "Can you learn?",
+    "answer": "I don’t learn permanently from conversations, but I can adapt responses based on the current context."
+  },
+  {
+    "question": "Are you always available?",
+    "answer": "Yes, I am available anytime you need assistance."
+  }
+]
